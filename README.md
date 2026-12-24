@@ -10,7 +10,7 @@ Amdahl's Law, threads, locks, multiprocessing, asyncio, deadlocks, MapReduce, an
 > - *Historical curriculum reference: VSU CSCI 471 (Fall 2021)*
 
 
-### Module 1 — Concurrency & Threads
+### Module 1: Concurrency & Threads
 
 | Chapter | What you learn |
 |---|---|
@@ -19,14 +19,14 @@ Amdahl's Law, threads, locks, multiprocessing, asyncio, deadlocks, MapReduce, an
 | [Concurrent I/O & Futures](Chapter03_Concurrent_IO_and_Futures.ipynb) | `ThreadPoolExecutor` speedup & timeouts |
 | [Deadlocks & Semaphores](Chapter06_Deadlocks_and_Semaphores.ipynb) | Consistent lock ordering & bounded throttling |
 
-### Module 2 — Processes & Pipelines
+### Module 2: Processes & Pipelines
 
 | Chapter | What you learn |
 |---|---|
 | [Multiprocessing & IPC](Chapter04_Multiprocessing_and_IPC.ipynb) | CPU-bound `multiprocessing.Pool` bypassing GIL |
 | [Parallel Sort & Pipelines](Chapter08_Parallel_Merge_Sort_and_Pipeline.ipynb) | Chunked merge sort & bounded 2-stage queue |
 
-### Module 3 — Async & Distributed Patterns
+### Module 3: Async & Distributed Patterns
 
 | Chapter | What you learn |
 |---|---|
