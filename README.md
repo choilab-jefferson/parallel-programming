@@ -2,23 +2,36 @@
 
 ## Parallel & Distributed Programming with Python
 
-A hands-on, notebook-based open course covering concurrency vs. parallelism, Amdahl's Law, threads, locks, queues, ThreadPoolExecutor, multiprocessing, and asyncio.
+Amdahl's Law, threads, locks, multiprocessing, asyncio, deadlocks, MapReduce, and pipelines.
 
 > **Copyright & Open License:** All text, Python code, exercises, and generated figures in this repository are **newly authored original works** prepared for open public release. No third-party textbook text, publisher figures, vendor lab manuals, or student records are included.
-> - Code: **MIT License**
-> - Narrative & diagrams: **CC BY 4.0**
-> - Course page: [https://qradiomics.com/courses/parallel-programming/](https://qradiomics.com/courses/parallel-programming/)
+> - Code: **MIT License** · Narrative & diagrams: **CC BY 4.0**
+> - Web Lecture Notes: [https://qradiomics.com/courses/parallel-programming/#lecture-notes](https://qradiomics.com/courses/parallel-programming/#lecture-notes)
 > - *Historical curriculum reference: VSU CSCI 471 (Fall 2021)*
+
+
+### Module 1 — Concurrency & Threads
 
 | Chapter | What you learn |
 |---|---|
-| [1. Concurrency Foundations](Chapter01_Concurrency_Foundations.ipynb) | Concurrency vs parallelism, GIL, Amdahl's Law plot |
-| [2. Threading & Synchronization](Chapter02_Threading_and_Synchronization.ipynb) | SafeCounter with Lock, producer-consumer Queue |
-| [3. Concurrent I/O & Futures](Chapter03_Concurrent_IO_and_Futures.ipynb) | ThreadPoolExecutor simulated network I/O speedup |
-| [4. Multiprocessing & IPC](Chapter04_Multiprocessing_and_IPC.ipynb) | CPU-bound multiprocessing.Pool bypassing the GIL |
-| [5. Async Programming](Chapter05_Async_Programming.ipynb) | Coroutines, async/await, asyncio.gather |
-| [6. Distributed Patterns & Deadlocks](Chapter06_Distributed_Patterns_and_Deadlocks.ipynb) | Lock ordering, Semaphore bounded concurrency, MapReduce |
-| [7. Parallel Merge Sort & Pipelines](Chapter07_Parallel_Merge_Sort_and_Pipeline.ipynb) | Divide-and-conquer parallel sort, bounded queue pipeline |
+| [Concurrency Foundations](Chapter01_Concurrency_Foundations.ipynb) | Concurrency vs parallelism, GIL, Amdahl's Law |
+| [Threading & Locks](Chapter02_Threading_and_Synchronization.ipynb) | `SafeCounter`, `Lock`, thread-safe `Queue` |
+| [Concurrent I/O & Futures](Chapter03_Concurrent_IO_and_Futures.ipynb) | `ThreadPoolExecutor` speedup & timeouts |
+| [Deadlocks & Semaphores](Chapter06_Deadlocks_and_Semaphores.ipynb) | Consistent lock ordering & bounded throttling |
+
+### Module 2 — Processes & Pipelines
+
+| Chapter | What you learn |
+|---|---|
+| [Multiprocessing & IPC](Chapter04_Multiprocessing_and_IPC.ipynb) | CPU-bound `multiprocessing.Pool` bypassing GIL |
+| [Parallel Sort & Pipelines](Chapter08_Parallel_Merge_Sort_and_Pipeline.ipynb) | Chunked merge sort & bounded 2-stage queue |
+
+### Module 3 — Async & Distributed Patterns
+
+| Chapter | What you learn |
+|---|---|
+| [Async Programming (`asyncio`)](Chapter05_Async_Programming.ipynb) | Coroutines, `async`/`await`, `asyncio.gather` |
+| [MapReduce Pattern](Chapter07_MapReduce_Pattern.ipynb) | Map → shuffle → reduce word count |
 
 ## Running the notebooks
 
@@ -26,15 +39,16 @@ A hands-on, notebook-based open course covering concurrency vs. parallelism, Amd
 
 | Chapter | |
 |---|---|
-| 1. Concurrency Foundations | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/parallel-programming/blob/main/Chapter01_Concurrency_Foundations.ipynb) |
-| 2. Threading & Synchronization | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/parallel-programming/blob/main/Chapter02_Threading_and_Synchronization.ipynb) |
-| 3. Concurrent I/O & Futures | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/parallel-programming/blob/main/Chapter03_Concurrent_IO_and_Futures.ipynb) |
-| 4. Multiprocessing & IPC | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/parallel-programming/blob/main/Chapter04_Multiprocessing_and_IPC.ipynb) |
-| 5. Async Programming | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/parallel-programming/blob/main/Chapter05_Async_Programming.ipynb) |
-| 6. Distributed Patterns & Deadlocks | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/parallel-programming/blob/main/Chapter06_Distributed_Patterns_and_Deadlocks.ipynb) |
-| 7. Parallel Merge Sort & Pipelines | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/parallel-programming/blob/main/Chapter07_Parallel_Merge_Sort_and_Pipeline.ipynb) |
+| Module 1: Concurrency Foundations | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/parallel-programming/blob/main/Chapter01_Concurrency_Foundations.ipynb) |
+| Module 1: Threading & Locks | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/parallel-programming/blob/main/Chapter02_Threading_and_Synchronization.ipynb) |
+| Module 1: Concurrent I/O & Futures | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/parallel-programming/blob/main/Chapter03_Concurrent_IO_and_Futures.ipynb) |
+| Module 1: Deadlocks & Semaphores | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/parallel-programming/blob/main/Chapter06_Deadlocks_and_Semaphores.ipynb) |
+| Module 2: Multiprocessing & IPC | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/parallel-programming/blob/main/Chapter04_Multiprocessing_and_IPC.ipynb) |
+| Module 2: Parallel Sort & Pipelines | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/parallel-programming/blob/main/Chapter08_Parallel_Merge_Sort_and_Pipeline.ipynb) |
+| Module 3: Async Programming (`asyncio`) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/parallel-programming/blob/main/Chapter05_Async_Programming.ipynb) |
+| Module 3: MapReduce Pattern | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/parallel-programming/blob/main/Chapter07_MapReduce_Pattern.ipynb) |
 
-Local execution is also supported:
+Local execution:
 
 ```bash
 git clone https://github.com/choilab-jefferson/parallel-programming.git
