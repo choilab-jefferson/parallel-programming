@@ -18,6 +18,7 @@ A hands-on, notebook-based open course covering concurrency vs. parallelism, Amd
 | [4. Multiprocessing & IPC](Chapter04_Multiprocessing_and_IPC.ipynb) | CPU-bound multiprocessing.Pool bypassing the GIL |
 | [5. Async Programming](Chapter05_Async_Programming.ipynb) | Coroutines, async/await, asyncio.gather |
 | [6. Distributed Patterns & Deadlocks](Chapter06_Distributed_Patterns_and_Deadlocks.ipynb) | Lock ordering, Semaphore bounded concurrency, MapReduce |
+| [7. Parallel Merge Sort & Pipelines](Chapter07_Parallel_Merge_Sort_and_Pipeline.ipynb) | Divide-and-conquer parallel sort, bounded queue pipeline |
 
 ## Running the notebooks
 
@@ -31,6 +32,7 @@ A hands-on, notebook-based open course covering concurrency vs. parallelism, Amd
 | 4. Multiprocessing & IPC | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/parallel-programming/blob/main/Chapter04_Multiprocessing_and_IPC.ipynb) |
 | 5. Async Programming | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/parallel-programming/blob/main/Chapter05_Async_Programming.ipynb) |
 | 6. Distributed Patterns & Deadlocks | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/parallel-programming/blob/main/Chapter06_Distributed_Patterns_and_Deadlocks.ipynb) |
+| 7. Parallel Merge Sort & Pipelines | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/parallel-programming/blob/main/Chapter07_Parallel_Merge_Sort_and_Pipeline.ipynb) |
 
 Local execution is also supported:
 
