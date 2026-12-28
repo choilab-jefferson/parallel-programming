@@ -6,7 +6,6 @@ Amdahl's Law, threads, locks, multiprocessing, asyncio, deadlocks, MapReduce, an
 
 > **License:** MIT (code) · CC BY 4.0 (text & diagrams)
 > - Web Lecture Notes: [https://qradiomics.com/courses/parallel-programming/#lecture-notes](https://qradiomics.com/courses/parallel-programming/#lecture-notes)
-> - *Historical curriculum reference: VSU CSCI 471 (Fall 2021)*
 
 
 ### Module 1: Concurrency & Threads
